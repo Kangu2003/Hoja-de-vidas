@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaeaea;
+}
+
+.foto-perfil {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 2px solid #000;
+}
+
+
+.cv {
+    display: flex;
+    width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    color: #000;
+}
+
+/* COLUMNA IZQUIERDA */
+.col-izq {
+    width: 30%;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+.col-izq h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.col-izq h2 {
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.col-izq h3 {
+    font-size: 14px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.col-izq p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+/* COLUMNA DERECHA */
+.col-der {
+    width: 70%;
+    padding: 25px;
+}
+
+.col-der h3 {
+    font-size: 15px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.col-der p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.item {
+    margin-top: 10px;
+}
+
+.fecha {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.lista {
+    padding-left: 18px;
+}
+
+.lista li {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
